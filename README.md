@@ -23,9 +23,10 @@ Computer Science undergraduate at **KNUST** focused on backend architecture, rel
 
 | Project | Stack | Engineering Highlights |
 | :--- | :--- | :--- |
-| **[PulseOps](https://github.com/Caleb-Aheto/pulseops)** | `Python` `FastAPI` `Typer` `SQLAlchemy` `Docker` | Self-hosted service telemetry, log schema auditor, and synthetic uptime monitoring engine with CLI & containerized deployment. |
-| **[AGCM Technical Portal](https://github.com/Caleb-Aheto/agcm-knust-technical)** | `JavaScript` `React` `System Design` | Live audio engineering, FOH mixing patch-sheet planner, and technical service operations portal for AGCM–KNUST. |
-| **EAGCMS** *(Private Enterprise)* | `Java` `Spring Boot` `PostgreSQL` `Flyway` `JWT` | Production church management backend featuring role-based JWT authentication, versioned Flyway migrations, and transactional reporting. |
+| **[PulseOps](https://github.com/Caleb-Aheto/pulseops)** | `Python` `FastAPI` `Typer` `SQLAlchemy` `Docker` | Self-hosted service telemetry, log schema auditor, and synthetic uptime engine with CLI, REST API, and APScheduler worker. |
+| **[AGCM Technical Portal](https://github.com/Caleb-Aheto/agcm-knust-technical)** · [Live](https://agcm-knust-technical.vercel.app) | `JavaScript` `ES Modules` `PWA` `Strict CSP` | Offline-first FOH audio engineering and service planning portal driven by a validated rig state engine (`agcm-rig` v1). |
+| **[CS Study Cockpit](https://github.com/Caleb-Aheto/cs-study-cockpit)** · [Live](https://caleb-aheto.github.io/cs-study-cockpit/) | `JavaScript` `HTML5` `Tailwind` `SVG` | Zero-build CS workspace featuring a 5-algorithm frame visualizer, weighted CWA forecaster, and 6-pillar active recall suite. |
+| **EAGCMS** *(Private Enterprise)* | `Java` `Spring Boot` `PostgreSQL` `Flyway` `JWT` | Production church management backend with role-based JWT security, versioned Flyway migrations, and transactional reporting. |
 
 ---
 
