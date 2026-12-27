@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="200" viewBox="0 0 860 200" role="img" aria-labelledby="t d">
+  <title id="t">Caleb Kwaku Aheto</title>
+  <desc id="d">backend · systems · full-stack</desc>
+  <defs>
+    <clipPath id="card"><rect width="860" height="200" rx="10"/></clipPath>
+    <linearGradient id="deep" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0c4a6e"/>
+      <stop offset="1" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="mid" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#1e293b"/>
+      <stop offset="1" stop-color="#0c4a6e"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#38bdf8" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#0ea5e9" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#card)">
+    <rect width="860" height="200" fill="#0d1117"/>
+    <path d="M0 158C120 128 230 134 350 154S600 184 700 160S820 134 860 140V200H0Z" fill="url(#deep)" opacity="0.4"/>
+    <path d="M0 176C110 184 210 160 330 162S560 190 680 180S810 156 860 160V200H0Z" fill="url(#mid)" opacity="0.65"/>
+    <path d="M0 176C110 184 210 160 330 162S560 190 680 180S810 156 860 160" fill="none" stroke="url(#line)" stroke-width="1.5"/>
+    <path d="M0 190C140 178 260 184 400 190S700 196 860 182V200H0Z" fill="#0ea5e9" opacity="0.22"/>
+  </g>
+  <g text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace">
+    <text x="430" y="82" font-size="50" font-weight="700" fill="#e6edf3">Caleb Kwaku Aheto</text>
+    <text x="430" y="120" font-size="23" fill="#8b949e">backend <tspan fill="#38bdf8">·</tspan> systems <tspan fill="#38bdf8">·</tspan> full-stack</text>
+  </g>
+</svg>

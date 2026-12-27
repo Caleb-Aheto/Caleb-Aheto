@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" role="img" aria-label="SQL Server">
+  <title>SQL Server</title>
+  <rect x="0.5" y="0.5" width="47" height="47" rx="10" fill="#161b22" stroke="#30363d"/>
+  <g fill="none" stroke="#38bdf8" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><ellipse cx="24" cy="13.500" rx="12" ry="4"/><path d="M12 13.500v21c0 2.200 5.400 4 12 4s12-1.800 12-4v-21"/></g><g fill="none" stroke="#38bdf8" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.700"><path d="M19.700 23.600c-.4-.8-1.100-1.100-1.900-1.100-1.200 0-2 .7-2 1.700 0 2.500 4.100 1.300 4.100 3.900 0 1.100-.9 1.900-2.200 1.900-1 0-1.800-.4-2.200-1.300"/><ellipse cx="24.600" cy="26.200" rx="2.500" ry="3.700"/><path d="M25.200 28.300l2 2.200M29.700 22.500v7.400h3.100"/></g>
+</svg>

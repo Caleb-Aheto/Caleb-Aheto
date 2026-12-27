@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" role="img" aria-label="Java">
+  <title>Java</title>
+  <rect x="0.5" y="0.5" width="47" height="47" rx="10" fill="#161b22" stroke="#30363d"/>
+  <g fill="none" stroke="#38bdf8" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M14 23h17v6a6 6 0 0 1-6 6h-5a6 6 0 0 1-6-6z"/><path d="M31 25h2a3 3 0 0 1 0 6h-2"/><path d="M13 38.5h19"/><path d="M19.5 19c-2.5-3 2.5-4.500 0-8M25.500 19c-2.500-3 2.500-4.500 0-8"/></g>
+</svg>
