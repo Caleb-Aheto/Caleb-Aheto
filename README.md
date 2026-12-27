@@ -8,44 +8,29 @@
   <!-- · <a href="https://YOUR-PORTFOLIO">portfolio</a> -->
 </p>
 
-### ~/whoami
+### About
 
-```python
-whoami = {
-    "name": "Caleb Kwaku Aheto",
-    "base": "Ghana",
-    "education": "BSc. Computer Science · KNUST",
-    "role": "Backend & Systems-Focused Full-Stack Engineer",
-    "focus": [
-        "Backend Architecture",
-        "Observability & Telemetry",
-        "Relational Databases",
-        "Live Audio Systems",
-    ],
-    "domains": ["Developer Tools", "Church & Org Ops", "EdTech"],
-    "principle": "Type safety, clean boundaries, and code that stays easy to change.",
-}
-```
+Computer Science student at **KNUST** in Ghana. I build backend-focused software—REST APIs, relational databases, and self-hosted tools—mostly in Java, Spring Boot, and Python. I also work on live sound systems, so I care a lot about tools that stay predictable under pressure.
 
-### ~/building
+### Projects
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <p><strong>◆ PulseOps</strong> · <a href="https://github.com/Caleb-Aheto/pulseops">repo</a><br><sub>service telemetry &amp; uptime</sub></p>
-      <p>Self-hosted service telemetry, log schema auditor, and synthetic uptime engine.</p>
+      <p>Probes your HTTP services, tracks incidents, and audits access logs. Self-hosted.</p>
       <code>python</code> <code>fastapi</code> <code>typer</code> <code>sqlalchemy</code> <code>docker</code>
     </td>
     <td width="50%" valign="top">
       <p><strong>◆ AGCM-KNUST Technical</strong> · <a href="https://github.com/Caleb-Aheto/agcm-knust-technical">repo</a> · <a href="https://agcm-knust-technical.vercel.app">live</a><br><sub>live audio &amp; service planning</sub></p>
-      <p>Offline-first FOH audio engineering and service planning portal driven by a validated rig state engine.</p>
+      <p>Offline-first portal for live sound crews. Patch sheets and checklists all come from one rig definition.</p>
       <code>javascript</code> <code>es-modules</code> <code>pwa</code> <code>strict-csp</code>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <p><strong>◆ CS Study Cockpit</strong> · <a href="https://github.com/Caleb-Aheto/cs-study-cockpit">repo</a> · <a href="https://caleb-aheto.github.io/cs-study-cockpit/">live</a><br><sub>computer science workspace</sub></p>
-      <p>Zero-build: 5-algorithm frame visualizer, weighted CWA forecaster, 6-pillar active recall suite.</p>
+      <p>Step through five algorithms, forecast the exam scores you need, and drill core CS topics.</p>
       <code>javascript</code> <code>html5</code> <code>tailwind</code> <code>svg</code>
     </td>
     <td width="50%" valign="top">
@@ -56,7 +41,7 @@ whoami = {
   </tr>
 </table>
 
-### ~/stack
+### Stack
 
 <p align="center">
   <img src="assets/icons/java.svg" width="40" height="40" alt="Java" title="Java">
@@ -78,7 +63,7 @@ whoami = {
 
 <p align="center"><sub>+ sqlalchemy · flyway · jwt · rest apis · tailwind</sub></p>
 
-### ~/stats
+### Activity
 
 <p align="center">
   <img src="assets/generated/stats.svg" width="408" alt="GitHub activity over the last 12 months">
