@@ -1,17 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="408" height="190" viewBox="0 0 408 190" role="img" aria-label="Top languages by bytes, excluding HTML and CSS: Python 61.6%, JavaScript 38.2%, other 0.2%">
-<title>Top languages by bytes, excluding HTML and CSS: Python 61.6%, JavaScript 38.2%, other 0.2%</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="408" height="190" viewBox="0 0 408 190" role="img" aria-label="Top languages by bytes, excluding HTML and CSS: Python 61.9%, JavaScript 37.9%, other 0.2%">
+<title>Top languages by bytes, excluding HTML and CSS: Python 61.9%, JavaScript 37.9%, other 0.2%</title>
 <style>text{font-family:ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace;fill:#8b949e;font-size:11px}.h{fill:#e6edf3;font-size:13px;font-weight:600}.l{fill:#e6edf3;font-size:12px}</style>
 <rect x="0.5" y="0.5" width="407" height="189" rx="10" fill="#0d1117" stroke="#30363d"/>
 <text class="h" x="20" y="31">languages</text>
 <text x="388" y="31" text-anchor="end">by bytes, excl. html/css</text>
 <text class="l" x="20" y="80.0">python</text>
 <rect x="146" y="72.0" width="186" height="8" rx="4" fill="#161b22"/>
-<path d="M146 72.0h110.7a4.0 4 0 0 1 0 8h-110.7z" fill="#38bdf8"/>
-<text class="l" x="388" y="80.0" text-anchor="end">61.6%</text>
+<path d="M146 72.0h111.1a4.0 4 0 0 1 0 8h-111.1z" fill="#38bdf8"/>
+<text class="l" x="388" y="80.0" text-anchor="end">61.9%</text>
 <text class="l" x="20" y="116.0">javascript</text>
 <rect x="146" y="108.0" width="186" height="8" rx="4" fill="#161b22"/>
-<path d="M146 108.0h67.0a4.0 4 0 0 1 0 8h-67.0z" fill="#38bdf8"/>
-<text class="l" x="388" y="116.0" text-anchor="end">38.2%</text>
+<path d="M146 108.0h66.5a4.0 4 0 0 1 0 8h-66.5z" fill="#38bdf8"/>
+<text class="l" x="388" y="116.0" text-anchor="end">37.9%</text>
 <text class="l" x="20" y="152.0">other</text>
 <rect x="146" y="144.0" width="186" height="8" rx="4" fill="#161b22"/>
 <path d="M146 144.0h1.5a1.5 4 0 0 1 0 8h-1.5z" fill="#38bdf8"/>
