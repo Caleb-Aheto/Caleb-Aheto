@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="60" viewBox="0 0 860 60" role="img" aria-labelledby="t">
+  <title id="t">Decorative wave footer</title>
+  <defs>
+    <clipPath id="card"><rect width="860" height="60" rx="10"/></clipPath>
+    <linearGradient id="deep" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#1e293b"/>
+      <stop offset="1" stop-color="#0c4a6e"/>
+    </linearGradient>
+    <linearGradient id="mid" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0c4a6e"/>
+      <stop offset="1" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#38bdf8" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#0ea5e9" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#card)">
+    <rect width="860" height="60" fill="#0d1117"/>
+    <path d="M0 18C120 6 220 32 350 26S580 4 690 16S820 32 860 22V60H0Z" fill="url(#deep)" opacity="0.4"/>
+    <path d="M0 36C110 26 230 44 350 40S570 22 690 34S820 44 860 36V60H0Z" fill="url(#mid)" opacity="0.65"/>
+    <path d="M0 36C110 26 230 44 350 40S570 22 690 34S820 44 860 36" fill="none" stroke="url(#line)" stroke-width="1.5"/>
+    <path d="M0 50C140 56 270 44 420 48S720 56 860 48V60H0Z" fill="#0ea5e9" opacity="0.22"/>
+  </g>
+</svg>
