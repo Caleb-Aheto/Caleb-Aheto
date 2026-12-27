@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" width="860" alt="Caleb Kwaku Aheto: backend, systems, full-stack">
+  <img src="assets/banner.svg" width="860" alt="Caleb Kwaku Aheto">
 </p>
 
 <p align="center">

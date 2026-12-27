@@ -159,7 +159,7 @@ def render_stats(activity: dict) -> str:
         (300, "active days", sum(day["contributionCount"] > 0 for day in days)),
     ]
     body = [
-        '<text class="h" x="20" y="31">activity</text>',
+        '<text class="h" x="20" y="31">overview</text>',
         '<text x="388" y="31" text-anchor="end">last 12 months</text>',
         f'<text class="n" x="20" y="88">{total:,}</text>',
         '<text x="20" y="108">contributions</text>',
